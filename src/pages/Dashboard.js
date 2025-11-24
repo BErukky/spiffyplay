@@ -44,7 +44,7 @@ const Dashboard = () => {
   return (
     <div className="overlay-body">
       <div id="vantajs-bg"></div>
-      
+
       <Header />
 
       {/* Main Banner */}
@@ -67,9 +67,9 @@ const Dashboard = () => {
                 </div>
               </div>
             </div>
-            <div className="col-lg-6 for-des">
+            <div className="col-lg-6">
               <div className="banner-img wow right-animation">
-                <div className="back-img" style={{backgroundImage: 'url(/assets/images/alexander-shatov.jpg)'}}></div>
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/alexander-shatov.jpg)' }}></div>
               </div>
             </div>
           </div>
@@ -91,7 +91,7 @@ const Dashboard = () => {
             <div className="row g-5">
               <div className="col-lg-6">
                 <Link to="/artists/1" className="artist-box odd wow left-animation">
-                  <div className="back-img" style={{backgroundImage: 'url(/assets/images/jesse-ramirez.jpg)'}}>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/jesse-ramirez.jpg)' }}>
                     <div className="rotate-text">
                       <span>Jewel Lee</span>
                     </div>
@@ -106,7 +106,7 @@ const Dashboard = () => {
                   <div className="artist-content">
                     <p>Electronic music producer known for innovative beats and atmospheric soundscapes.</p>
                   </div>
-                  <div className="back-img" style={{backgroundImage: 'url(/assets/images/sam-moqadam.jpg)'}}>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/sam-moqadam.jpg)' }}>
                     <div className="rotate-text">
                       <span>Frankie Stein</span>
                     </div>
@@ -115,7 +115,7 @@ const Dashboard = () => {
               </div>
               <div className="col-lg-6">
                 <Link to="/artists/3" className="artist-box odd wow left-animation">
-                  <div className="back-img" style={{backgroundImage: 'url(/assets/images/vishnu-r-nair.jpg)'}}>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/vishnu-r-nair.jpg)' }}>
                     <div className="rotate-text">
                       <span>vishnu r nair</span>
                     </div>
@@ -130,7 +130,7 @@ const Dashboard = () => {
                   <div className="artist-content">
                     <p>Multi-instrumentalist creating fusion music that bridges different genres and cultures.</p>
                   </div>
-                  <div className="back-img" style={{backgroundImage: 'url(/assets/images/vidar-nordli-mathisen.jpg)'}}>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/vidar-nordli-mathisen.jpg)' }}>
                     <div className="rotate-text">
                       <span>vidar nordli</span>
                     </div>
@@ -165,7 +165,7 @@ const Dashboard = () => {
                   <div className="row">
                     <div className="col-lg-4">
                       <Link to="/albums/1" className="album-box wow fadeup-animation">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/austin-neill.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/austin-neill.jpg)' }}></div>
                         <h3 className="h3-title">Broken Song</h3>
                         <h4 className="singer-name">
                           <span>austin neill</span>
@@ -174,7 +174,7 @@ const Dashboard = () => {
                     </div>
                     <div className="col-lg-4">
                       <Link to="/albums/2" className="album-box middle-box wow fadeup-animation">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/joshua-fuller.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/joshua-fuller.jpg)' }}></div>
                         <h3 className="h3-title">Blue Ghost</h3>
                         <h4 className="singer-name">
                           <span>joshua fuller</span>
@@ -183,7 +183,7 @@ const Dashboard = () => {
                     </div>
                     <div className="col-lg-4">
                       <Link to="/albums/3" className="album-box wow fadeup-animation">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/slim-emcee.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/slim-emcee.jpg)' }}></div>
                         <h3 className="h3-title">Altered Song</h3>
                         <h4 className="singer-name">
                           <span>slim emcee</span>
@@ -251,7 +251,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/austin-neill.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/austin-neill.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -270,7 +270,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/joshua-fuller.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/joshua-fuller.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -289,7 +289,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/slim-emcee.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/slim-emcee.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -308,7 +308,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/nick-karvounis.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/nick-karvounis.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -327,7 +327,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/felipe-portella.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/felipe-portella.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -346,7 +346,7 @@ const Dashboard = () => {
                   <div className="col-lg-6 col-md-6">
                     <div className="music-list-box wow right-animation">
                       <div className="music-list-image">
-                        <div className="back-img" style={{backgroundImage: 'url(/assets/images/minh-pham.jpg)'}}></div>
+                        <div className="back-img" style={{ backgroundImage: 'url(/assets/images/minh-pham.jpg)' }}></div>
                       </div>
                       <div className="music-list-info">
                         <div className="music-info">
@@ -418,46 +418,44 @@ const Dashboard = () => {
             </div>
           </div>
           <div className="event-row">
-            <div className="event-slider">
-              <div className="swiper-wrapper">
-                <div className="swiper-slide">
-                  <div className="event-box">
-                    <span className="date-tag">20 <span>nov</span></span>
-                    <div className="back-img" style={{backgroundImage: 'url(/assets/images/karsten-winegeart.jpg)'}}></div>
-                    <div className="event-content">
-                      <Link to="/events" title="karsten Winegeart">karsten-winegeart</Link>
-                      <span>Wakestock Festival</span>
-                    </div>
+            <div className="row g-4">
+              <div className="col-lg-6 col-md-12">
+                <div className="event-box wow fadeup-animation" data-wow-delay="0.2s">
+                  <span className="date-tag">20 <span>nov</span></span>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/karsten-winegeart.jpg)' }}></div>
+                  <div className="event-content">
+                    <Link to="/events" title="karsten Winegeart">karsten-winegeart</Link>
+                    <span>Wakestock Festival</span>
                   </div>
                 </div>
-                <div className="swiper-slide">
-                  <div className="event-box">
-                    <span className="date-tag">30 <span>jul</span></span>
-                    <div className="back-img" style={{backgroundImage: 'url(/assets/images/colin-lloyd.jpg)'}}></div>
-                    <div className="event-content">
-                      <Link to="/events" title="Colin Lloyd">colin-lloyd</Link>
-                      <span>Wakestock Festival</span>
-                    </div>
+              </div>
+              <div className="col-lg-6 col-md-12">
+                <div className="event-box wow fadeup-animation" data-wow-delay="0.4s">
+                  <span className="date-tag">30 <span>jul</span></span>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/colin-lloyd.jpg)' }}></div>
+                  <div className="event-content">
+                    <Link to="/events" title="Colin Lloyd">colin-lloyd</Link>
+                    <span>Wakestock Festival</span>
                   </div>
                 </div>
-                <div className="swiper-slide">
-                  <div className="event-box">
-                    <span className="date-tag">7 <span>feb</span></span>
-                    <div className="back-img" style={{backgroundImage: 'url(/assets/images/dimitri.jpg)'}}></div>
-                    <div className="event-content">
-                      <Link to="/events" title="AfterHills Festival">AfterHills Festival</Link>
-                      <span>Wakestock Festival</span>
-                    </div>
+              </div>
+              <div className="col-lg-6 col-md-12">
+                <div className="event-box wow fadeup-animation" data-wow-delay="0.6s">
+                  <span className="date-tag">7 <span>feb</span></span>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/dimitri.jpg)' }}></div>
+                  <div className="event-content">
+                    <Link to="/events" title="AfterHills Festival">AfterHills Festival</Link>
+                    <span>Wakestock Festival</span>
                   </div>
                 </div>
-                <div className="swiper-slide">
-                  <div className="event-box">
-                    <span className="date-tag">31 <span>dec</span></span>
-                    <div className="back-img" style={{backgroundImage: 'url(/assets/images/jesse-ramirez.jpg)'}}></div>
-                    <div className="event-content">
-                      <Link to="/events" title="AfterHills Festival">AfterHills Festival</Link>
-                      <span>Wakestock Festival</span>
-                    </div>
+              </div>
+              <div className="col-lg-6 col-md-12">
+                <div className="event-box wow fadeup-animation" data-wow-delay="0.8s">
+                  <span className="date-tag">31 <span>dec</span></span>
+                  <div className="back-img" style={{ backgroundImage: 'url(/assets/images/jesse-ramirez.jpg)' }}></div>
+                  <div className="event-content">
+                    <Link to="/events" title="AfterHills Festival">AfterHills Festival</Link>
+                    <span>Wakestock Festival</span>
                   </div>
                 </div>
               </div>
@@ -565,48 +563,66 @@ const Dashboard = () => {
       </div>
 
       {/* Video Gallery */}
-      <div className="video-gallery video-slider">
-        <div className="swiper-wrapper">
-          <div className="video-box swiper-slide">
-            <div className="back-img" style={{backgroundImage: 'url(/assets/images/ricardo-nunes.jpg)'}}>
-              <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
-                <i className="fas fa-play"></i>
-              </a>
+      <div className="video-gallery">
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-12">
+              <div className="title">
+                <h2 className="h2-title wow fadeup-animation">Video Gallery</h2>
+              </div>
             </div>
-          </div>
-          <div className="video-box swiper-slide">
-            <div className="back-img" style={{backgroundImage: 'url(/assets/images/abhimanyu-jhingan.jpg)'}}>
-              <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
-                <i className="fas fa-play"></i>
-              </a>
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="video-box wow fadeup-animation" data-wow-delay="0.2s">
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/ricardo-nunes.jpg)' }}>
+                  <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
+                    <i className="fas fa-play"></i>
+                  </a>
+                </div>
+              </div>
             </div>
-          </div>
-          <div className="video-box swiper-slide">
-            <div className="back-img" style={{backgroundImage: 'url(/assets/images/aditya-chinchure.jpg)'}}>
-              <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
-                <i className="fas fa-play"></i>
-              </a>
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="video-box wow fadeup-animation" data-wow-delay="0.3s">
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/abhimanyu-jhingan.jpg)' }}>
+                  <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
+                    <i className="fas fa-play"></i>
+                  </a>
+                </div>
+              </div>
             </div>
-          </div>
-          <div className="video-box swiper-slide">
-            <div className="back-img" style={{backgroundImage: 'url(/assets/images/nainoa-shizuru.jpg)'}}>
-              <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
-                <i className="fas fa-play"></i>
-              </a>
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="video-box wow fadeup-animation" data-wow-delay="0.4s">
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/aditya-chinchure.jpg)' }}>
+                  <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
+                    <i className="fas fa-play"></i>
+                  </a>
+                </div>
+              </div>
             </div>
-          </div>
-          <div className="video-box swiper-slide">
-            <div className="back-img" style={{backgroundImage: 'url(/assets/images/hanny-naibaho.jpg)'}}>
-              <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
-                <i className="fas fa-play"></i>
-              </a>
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="video-box wow fadeup-animation" data-wow-delay="0.5s">
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/nainoa-shizuru.jpg)' }}>
+                  <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
+                    <i className="fas fa-play"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-4 col-md-6 mb-4">
+              <div className="video-box wow fadeup-animation" data-wow-delay="0.6s">
+                <div className="back-img" style={{ backgroundImage: 'url(/assets/images/hanny-naibaho.jpg)' }}>
+                  <a href="/assets/video/video-gallery.mp4" data-fancybox title="Play">
+                    <i className="fas fa-play"></i>
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
+
       {/* Footer */}
-      <footer className="site-footer">
+      < footer className="site-footer" >
         <div className="follow-us">
           <div className="container">
             <div className="row">
@@ -666,8 +682,8 @@ const Dashboard = () => {
             </div>
           </div>
         </div>
-      </footer>
-    </div>
+      </footer >
+    </div >
   );
 };
 
