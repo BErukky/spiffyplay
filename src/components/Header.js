@@ -4,10 +4,15 @@ import { useAuth } from '../context/AuthContext';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const { user, logout } = useAuth();
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
+  };
+
+  const toggleSearch = () => {
+    setIsSearchOpen(!isSearchOpen);
   };
 
   const handleLogout = () => {
@@ -18,14 +23,29 @@ const Header = () => {
     <header className="site-header">
       <div className="container-fluid">
         <div className="row align-items-center">
-          <div className="col-lg-3">
+          <div className="col-lg-2 col-5 order-1">
             <div className="site-branding">
               <Link to="/dashboard" title="SpiffyPlay">
-                <img src="/assets/images/Logo-new.svg" alt="Logo" />
+                <img src="/assets/images/Logo-new.png" alt="Logo" />
               </Link>
             </div>
           </div>
-          <div className="col-lg-9">
+          <div className="col-lg-3 col-2 order-2 order-lg-2">
+            <div className={`header-search ${isSearchOpen ? 'search-active' : ''}`}>
+              <button type="button" className="search-toggle mobile-search-trigger" onClick={toggleSearch}>
+                 <i className={`fas ${isSearchOpen ? 'fa-times' : 'fa-search'}`}></i>
+              </button>
+              <form action="#">
+                <input 
+                    type="text" 
+                    placeholder="Search..." 
+                    onFocus={() => setIsSearchOpen(true)}
+                />
+                <button type="submit"><i className="fas fa-search"></i></button>
+              </form>
+            </div>
+          </div>
+          <div className="col-lg-7 col-5 order-3 order-lg-3">
             <div className="main-navigation">
               <button 
                 className={`hamburger for-mob ${isMenuOpen ? 'toggled' : ''}`}
@@ -42,7 +62,7 @@ const Header = () => {
                     <li><Link to="/artists" title="Artists">Artists</Link></li>
                     <li><Link to="/albums" title="Albums">Albums</Link></li>
                     <li><Link to="/events" title="Events">Events</Link></li>
-                    <li><Link to="/gallery" title="Gallery">Gallery</Link></li>
+
                     <li><Link to="/dashboard#songs" title="Songs">Songs</Link></li>
                     <li><Link to="/contact" title="Contact">Contact</Link></li>
                     <li className="user-menu">

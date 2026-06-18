@@ -87,6 +87,10 @@ h4,
 h5,
 h6 {
     color: var(--primary-color);
+    background: var(--gradient-color);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     font-family: var(--title-font);
     font-weight: 300;
     position: relative;
@@ -165,16 +169,18 @@ h6 {
 /*==========Common CSS ==========*/
 
 :root {
-    --primary-color: #14c285;
+    --primary-color: #00F3FF;
+    --gradient-color: linear-gradient(90deg, #00F3FF 0%, #0066FF 100%);
     --white-color: #ffffff;
     --dark-color: #272727;
     --body-color: #131a59;
     --box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
     --transition: 0.8s cubic-bezier(0.22, 0.78, 0.45, 1.02);
-    --input-color: #14c285;
+    --input-color: #00F3FF;
     --body-font: 'Poppins', sans-serif;
     --title-font: 'Josefin Sans', sans-serif;
-    --primary-overlay-color: 36, 77, 77;
+    --primary-overlay-color: 0, 243, 255;
+    --white-input-color: #ffffff;
 }
 
 body {
@@ -799,10 +805,9 @@ main::-webkit-scrollbar-track {
     left: 0px;
     top: 0;
     width: 100%;
-    z-index: 99;
-    transition: all 0.3s ease 0s;
-    padding: 30px 60px 0;
+    transition: all 0.5s;
 }
+
 
 .hamburger {
     height: 60px;
@@ -817,12 +822,13 @@ main::-webkit-scrollbar-track {
     z-index: 9999;
     /* transition: all 0.5s; */
     pointer-events: auto;
+    appearance: none !important;
     -webkit-appearance: none !important;
 }
 
 .site-branding {
     position: relative;
-    width: 50px;
+    width: 90px;
 }
 
 .site-branding a {
@@ -835,10 +841,8 @@ main::-webkit-scrollbar-track {
 }
 
 .menu-main-menu-container li {
-    display: inline-block;
-    float: left;
     position: relative;
-    margin: 0 30px;
+    margin: 0 15px;
 }
 
 .menu-main-menu-container ul {
@@ -846,6 +850,7 @@ main::-webkit-scrollbar-track {
     display: flex;
     align-items: center;
     justify-content: flex-end;
+    flex-wrap: nowrap;
 }
 
 .menu-main-menu-container li a {
@@ -881,6 +886,175 @@ main::-webkit-scrollbar-track {
 
 /*==========Header CSS End==========*/
 
+.header-search {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.header-search form {
+    position: relative;
+}
+
+.header-search input {
+    width: 100%;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    padding: 0 50px 0 20px;
+    color: var(--white-color);
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.header-search input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--primary-color);
+}
+
+.header-search input::placeholder {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.header-search button {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    height: 40px;
+    width: 40px;
+    background: transparent;
+    border: none;
+    color: var(--white-color);
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-search button:hover {
+    color: var(--primary-color);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.mobile-search-trigger {
+    display: none;
+}
+
+@media (max-width: 991px) {
+    /* Reset Layout */
+    .site-header .col-lg-3 {
+        position: relative !important;
+    }
+
+    .header-search {
+        position: relative;
+        width: 100%;
+        z-index: 99;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.3s ease;
+    }
+
+    /* Active State: Overlay the entire Header using Fixed Position */
+    .header-search.search-active {
+        position: fixed; /* Escape the column width constraint */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100px; /* Cover header area */
+        background: var(--body-color);
+        padding: 0 15px;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 99999;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+    /* Toggle Button */
+    .search-toggle {
+        background: var(--primary-color);
+        border: 2px solid var(--white-color);
+        border-radius: 50%;
+        color: var(--white-color); 
+        font-size: 20px;
+        min-width: 45px; /* Prevent shrinking */
+        width: 45px;
+        height: 45px;
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 101;
+        position: relative;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* When active, move toggle to right */
+    .header-search.search-active .search-toggle {
+        order: 2;
+        margin-left: 10px;
+        background: transparent; /* Optional: make it simpler when closing */
+        border: none;
+        box-shadow: none;
+        color: var(--white-color);
+        font-size: 28px;
+    }
+    
+    .mobile-search-trigger {
+        display: flex !important;
+    }
+
+    .header-search form {
+        display: none; /* Hide by default */
+        position: relative;
+        align-items: center;
+        background: transparent;
+    }
+    
+    /* When Active - Full Width Form */
+    .header-search.search-active form {
+        display: block; /* Show instantly */
+        width: 100%;
+        opacity: 1;
+        pointer-events: auto;
+        order: 1;
+        margin-right: 15px;
+    }
+
+    .header-search input {
+        width: 100%;
+        height: 50px;
+        padding: 0 50px 0 20px;
+        background: #ffffff !important; 
+        border: 2px solid var(--primary-color) !important;
+        border-radius: 30px;
+        color: #333 !important;
+        font-weight: 500;
+        outline: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .header-search button[type="submit"] {
+        position: absolute;
+        right: 5px;
+        top: 5px; /* Adjusted from 2px for 50px height */
+        z-index: 10;
+        color: var(--primary-color);
+        pointer-events: auto;
+    }
+    
+    .site-header {
+        padding: 20px 15px 0;
+    }
+}
+
 
 /*==========Banner CSS==========*/
 
@@ -915,10 +1089,10 @@ canvas {
     display: block;
 }
 
-.main-banner .row {
+/*.main-banner .row {
     height: 100vh;
 }
-
+*/
 .banner-img {
     width: 30vw;
     height: 30vw;
@@ -1022,6 +1196,7 @@ canvas {
     margin-left: auto;
     margin-top: 20px;
     display: -webkit-box;
+    line-clamp: 3;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
@@ -1759,27 +1934,6 @@ span.copyright-text {
     width: auto;
     display: inline-block;
     text-align: center;
-}
-
-.follow-us-row li a {
-    width: auto;
-    position: relative;
-    display: block;
-    pointer-events: auto;
-}
-
-span.big-text {
-    position: relative;
-    font-size: 110px;
-    line-height: 1em;
-    font-weight: 900;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white-color);
-    transition: all 0.5s;
-    text-transform: capitalize;
-    opacity: 0.09;
 }
 
 .follow-us-row li a:hover .big-text {
@@ -3672,3 +3826,62 @@ section.events-inner-section {
     }
 }
 /*========== Responsive Visibility CSS End ==========*/
+
+/*==========Loader CSS==========*/
+
+.loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+.musical-loader {
+    display: flex;
+    align-items: flex-end;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.musical-loader .bar {
+    width: 10px;
+    background: var(--primary-color);
+    margin: 0 3px;
+    animation: equalize 1s infinite;
+    border-radius: 5px;
+}
+
+.musical-loader .bar:nth-child(1) { animation-delay: 0.1s; height: 20px; }
+.musical-loader .bar:nth-child(2) { animation-delay: 0.3s; height: 40px; }
+.musical-loader .bar:nth-child(3) { animation-delay: 0.5s; height: 60px; }
+.musical-loader .bar:nth-child(4) { animation-delay: 0.2s; height: 30px; }
+.musical-loader .bar:nth-child(5) { animation-delay: 0.4s; height: 50px; }
+
+@keyframes equalize {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(1.5); }
+}
+
+.loader-container p {
+    color: var(--white-color);
+    font-family: var(--title-font);
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+/*==========Loader CSS End==========*/
